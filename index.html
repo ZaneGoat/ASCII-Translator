@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="phosphor">
 <head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070a09' stroke='%2335f298' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='34' fill='%2335f298'%3EA%3C/text%3E%3C/svg%3E" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Zane — ASCII Art</title>
@@ -1317,7 +1318,7 @@
               <span>Input Text</span>
               <button class="btn btn-sm btn-ghost" id="clearTextBtn">Clear</button>
             </div>
-            <textarea id="bannerInput" rows="2" placeholder="Type text (Enter for multi-line)...">GLYPHFORGE</textarea>
+            <textarea id="bannerInput" rows="2" placeholder="Type text (Enter for multi-line)...">ZAne-ASCII</textarea>
             <div class="chip-row" style="margin-top:0.5rem" id="samplePrompts">
               <button class="chip" data-sample="HELLO">HELLO</button>
               <button class="chip" data-sample="ASCII ART">ASCII ART</button>
@@ -1873,7 +1874,7 @@ Build cool stuff in plain text.
   </main>
 
   <footer class="footer-bar">
-    <span>GLYPHFORGE · 100% offline single-file studio · zero telemetry</span>
+    <span>ZAne-ASCII · 100% offline single-file studio · zero telemetry</span>
     <span>Shortcuts: <kbd>1</kbd>–<kbd>4</kbd> Tabs · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> Copy · <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> Copy Markdown</span>
   </footer>
 
@@ -1886,7 +1887,7 @@ Build cool stuff in plain text.
       </h3>
       <div>
         <label class="field-label">Window Title (optional chrome)</label>
-        <input type="text" id="pngTitle" value="GLYPHFORGE" maxlength="40" />
+        <input type="text" id="pngTitle" value="ZAne-ASCII" maxlength="40" />
       </div>
       <div class="row-2">
         <div>
@@ -2860,7 +2861,7 @@ Build cool stuff in plain text.
        5. STATE MANAGEMENT & BANNER STUDIO UI
        =================================================================== */
     const DEFAULT_BANNER_STATE = {
-      text: "GLYPHFORGE",
+      text: "ZAne-ASCII",
       font: "ansi-shadow",
       cat: "all",
       view: "single",
@@ -3000,7 +3001,7 @@ Build cool stuff in plain text.
         uniWrap.style.display = "none";
         gallery.style.display = "flex";
         well.classList.add("align-top");
-        const sampleText = bannerState.text.trim() || "GLYPHFORGE";
+        const sampleText = bannerState.text.trim() || "ZAne-ASCII";
         const previewState = Object.assign({}, bannerState, { text: sampleText.split("\n").slice(0, 2).join("\n") });
         gallery.innerHTML = FONT_REGISTRY.map(f => {
           const out = generateBanner(previewState, f.id);
@@ -3132,7 +3133,7 @@ Build cool stuff in plain text.
       const chrome = opts.chrome ?? true;
       const glow = opts.glow ?? true;
       const transparent = opts.transparent ?? false;
-      const title = (opts.title || "GLYPHFORGE").trim();
+      const title = (opts.title || "ZAne-ASCII").trim();
       const lineHeight = opts.lineHeight || 1.05;
       const bg = cs.getPropertyValue("--stage").trim() || "#070a09";
       const panelBg = cs.getPropertyValue("--bg-elev").trim() || "#0c1210";

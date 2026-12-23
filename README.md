@@ -32,7 +32,9 @@ Then open <http://localhost:8000>.
 - Encode and decode text with common character formats.
 - Use themes, saved settings, and keyboard shortcuts.
 
-The app is a single self-contained HTML file. Its JavaScript is embedded in `index.html`; it does not depend on a separate `.js` file or external assets. Image conversion runs locally in your browser.
+The app is a single self-contained HTML file. Its JavaScript is embedded in `index.html`; it does not depend on a separate `.js` file or external assets. Image conversion runs locally in your browser. The inline SVG favicon is self-contained; `zane-ascii.ico` is included for a Windows app shortcut.
+
+The supplied Windows `.lnk` points to an absolute path in the attached Desktop folder, so it is intentionally not included in this portable repository.
 
 ## Screenshot
 
