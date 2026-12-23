@@ -1,5 +1,11 @@
 # ASCII Translator
 
+```text
+╶─┐┌─┐┌┐╷┌─╴   ┌─┐┌─┐┌─╴┬┬
+┌─┘├─┤│└┤├╴ ╶─╴├─┤└─┐│  ││
+└─╴╵ ╵╵ ╵└─╴   ╵ ╵└─┘└─╴┴┴
+```
+
 A browser-based ASCII art and text studio. Write text, style it with character art, convert images to ASCII, frame messages in Unicode boxes, and encode or decode text.
 
 ```text
