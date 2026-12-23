@@ -36,6 +36,20 @@ The app is a single self-contained HTML file. Its JavaScript is embedded in `ind
 
 The supplied Windows `.lnk` points to an absolute path in the attached Desktop folder, so it is intentionally not included in this portable repository.
 
-## Screenshot
+## Screenshots
 
-![ASCII Translator running in a browser](screenshots/ascii-translator.png)
+### Banner Studio
+
+![Banner Studio generating ZAne-ASCII](screenshots/ascii-translator.png)
+
+### Image → ASCII
+
+![Image-to-ASCII conversion view](screenshots/image-to-ascii.png)
+
+### Boxes & Vault
+
+![Text-box and ASCII art vault view](screenshots/boxes-and-vault.png)
+
+### Code & Cipher
+
+![Text encoding and cipher tools](screenshots/codes-and-cipher.png)
